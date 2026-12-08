@@ -1,6 +1,6 @@
 ---
 title: "Ten Rounds on Eight Lines"
-date: 2026-12-08T12:00:00-08:00
+date: 2026-12-08T11:50:00-08:00
 draft: false
 tags: ["reliability", "review", "runbooks", "record-and-grain"]
 ---
